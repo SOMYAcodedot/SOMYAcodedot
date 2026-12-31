@@ -24,13 +24,12 @@ I design and build machine learning and AI solutions for enterprise, retail and 
 | **Deep learning** | PyTorch, TensorFlow, Keras |
 | **Generative AI** | Azure OpenAI, Microsoft Agent Framework, LangChain, Sentence Transformers |
 | **Vector search** | Azure AI Search, Qdrant, FAISS |
-| **Azure** | Microsoft Foundry, Azure ML, Databricks, AI Speech, Functions, Logic Apps, Key Vault, Entra ID |
-| **Data and BI** | Pandas, NumPy, Azure SQL, Cosmos DB, Data Lake, Power BI |
+| **Azure** | Microsoft Foundry, Foundry IQ, Azure ML, Databricks, AI Speech, Functions App, Logic Apps, Key Vault, Entra ID |
+| **AI-assisted development** | Claude Code, Claude, ChatGPT Enterprise |
+| **Data** | Pandas, NumPy, Azure SQL, Cosmos DB, Data Lake|
 | **Applications** | FastAPI, Django REST, Streamlit |
 
-## Current focus
 
-Taking AI solutions from proof of concept to production, MLOps, and evaluating RAG systems and AI agents.
 
 ## Education
 
