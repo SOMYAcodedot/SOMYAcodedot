@@ -4,7 +4,7 @@
 
 I design and build machine learning and AI solutions for enterprise, retail and manufacturing use cases, from data preparation and modelling to working applications on Azure.
 
-[LinkedIn](https://www.linkedin.com/in/somya-sharma-37b672222) · [Email](mailto:somyasharama12317@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/somya-sharma-37b672222) · [Email](mailto:somyasharma240902@gmail.com)
 
 ## What I work on
 
